@@ -7,4 +7,5 @@ var map = mmw.map;
 //mmw._common.setType('vector');
 map.flyTo({center : [77.43,28.701], zoom: 15});
 
-xrnav.start();
+// xrnav.
+start();
